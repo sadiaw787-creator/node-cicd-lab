@@ -16,6 +16,21 @@ function getStudentInfo(student) {
     };
 }
 
+// Function to calculate student grade
+function getGrade(marks) {
+    if (marks >= 80) {
+        return "A";
+    } else if (marks >= 70) {
+        return "B";
+    } else if (marks >= 60) {
+        return "C";
+    } else if (marks >= 50) {
+        return "D";
+    } else {
+        return "F";
+    }
+}
+
 // Display student information
 function displayStudent(student) {
     console.log("================================");
@@ -41,5 +56,6 @@ if (require.main === module) {
 // Export functions for testing
 module.exports = {
     getStudentInfo,
-    displayStudent
+    displayStudent,
+    getGrade
 };
